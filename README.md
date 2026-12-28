@@ -156,7 +156,6 @@ flowchart LR
   <img alt="LangChain" src="https://img.shields.io/badge/LangChain-0b1a33?style=for-the-badge&logo=langchain&logoColor=7FC8FF">
   <img alt="RAG" src="https://img.shields.io/badge/RAG-0b1a33?style=for-the-badge">
   <img alt="Vector databases" src="https://img.shields.io/badge/Vector%20databases-0b1a33?style=for-the-badge">
-  <img alt="Prompt engineering" src="https://img.shields.io/badge/Prompt%20engineering-0b1a33?style=for-the-badge">
 </p>
 
 **Frontend**
